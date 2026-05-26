@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart To-Do List Calendar</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Smart To-Do List Calendar</h1>
+
+<div class="calendar-header">
+<button id="prevMonth">◀</button>
+<h2 id="monthYear"></h2>
+<button id="nextMonth">▶</button>
+</div>
+
+<div class="calendar" id="calendar"></div>
+
+<div class="task-section">
+
+<h2 id="selectedDateTitle">Tasks</h2>
+
+<select id="filter">
+<option value="all">Show All Tasks</option>
+<option value="pending">Pending Tasks</option>
+<option value="completed">Completed Tasks</option>
+</select>
+
+<ul id="taskList"></ul>
+
+<h3>Add / Edit Task</h3>
+
+<form id="taskForm">
+
+<input type="text" id="title" placeholder="Task Title" required>
+
+<textarea id="description" placeholder="Task Description"></textarea>
+
+<select id="priority">
+<option value="Low">Low Priority</option>
+<option value="Medium">Medium Priority</option>
+<option value="High">High Priority</option>
+</select>
+
+<input type="time" id="time">
+
+<select id="status">
+<option value="Pending">Pending</option>
+<option value="Completed">Completed</option>
+</select>
+
+<button type="submit">Save Task</button>
+
+</form>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
